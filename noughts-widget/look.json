@@ -1,0 +1,7 @@
+{"level": 4, "use": "personal", "core": "the 3x3 board to tap, whose turn it is, who won, a play again control, wins of each side, 2 players or easy or tricky computer", "asked": "none; it follows the beach noughts and crosses game made earlier in this chat", "theme": "beach", "manner": null, "play": false, "build": "pingpong",
+"ideas": [
+{"name": "Starfish and rings", "body": "keys, a 3x3 board on sand where a cross is a starfish and a nought is a life ring", "move": "keys", "holds": "each key holds one square's piece, the winning three are lit", "own": true, "ground": "#FFD98A #F6C263 #D92F1C #1673D1, dark #43305A #5B4668", "rows": "two scores with their piece beside the board", "fit": 5},
+{"name": "Sea and sand split", "body": "split, two bands with the scores and the board between", "move": "split", "holds": "each band holds one side's wins, the lit band has the turn", "own": true, "ground": "#0B6FB0 #FFD98A #D92F1C, dark #123A5E #43305A", "rows": "one band a side", "fit": 3},
+{"name": "Beach tiles", "body": "keys, nine sea blue tiles with bold pieces", "move": "tiles", "holds": "a tile holds one square, a pale tile is open", "own": true, "ground": "#0B5E99 #084A7A #FFD15C #FFFFFF, dark #0D3554 #1B4B70", "rows": "piece then its wins", "fit": 4},
+{"name": "Plain board", "body": "count, type and one box alone with a flat board", "move": "plate", "holds": "the box holds the squares, a word says the turn", "own": true, "ground": "#FFE3A6 #F3C76E #B3261E, dark #3C2D4F #54416B", "rows": "name then wins", "fit": 3, "calm": true}
+]}
