@@ -1,0 +1,5 @@
+logs/
+report.html
+example-report.html
+*.tmp
+__pycache__/
